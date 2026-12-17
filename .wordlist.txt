@@ -1,0 +1,11 @@
+BEAST
+CMD
+CRAN
+Codecov
+GitHub
+beastier
+beastierinstall
+beautier
+codecov
+develop
+io
