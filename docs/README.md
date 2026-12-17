@@ -1,5 +1,6 @@
 # beastierinstall
 
+![beastierinstall logo](logo.svg){ align=right width="139" }
 `beastierinstall` is an R package to install and uninstall
 [BEAST2](https://www.beast2.org).
 

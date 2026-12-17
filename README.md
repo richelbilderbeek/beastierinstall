@@ -1,5 +1,8 @@
 # beastierinstall
 
+<!-- markdownlint-disable-next-line MD013 MD033 -->
+<img src="man/figures/logo.svg" align="right" height="139" alt="beastierinstall logo" />
+
 Branch   |[![GitHub Actions logo](man/figures/GitHubActions.png)](https://github.com/richelbilderbeek/beastierinstall/actions)                                                                                                       |[![Codecov logo](man/figures/Codecov.png)](https://www.codecov.io)
 ---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 `main`   |[![R-CMD-check](https://github.com/richelbilderbeek/beastierinstall/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/beastierinstall/actions/workflows/R-CMD-check.yaml)   |[![codecov.io](https://codecov.io/github/richelbilderbeek/beastierinstall/coverage.svg?branch=main)](https://codecov.io/github/richelbilderbeek/beastierinstall/branch/main)

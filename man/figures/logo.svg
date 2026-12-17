@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo of the beastierinstall R package: a hexagon sticker, 43.9 x 50.8 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" width="518.6" height="600" viewBox="0 0 518.6 600">
+  <title>beastierinstall</title>
+  <!-- Hexagon with border -->
+  <polygon points="259.3,6 513.4,153 513.4,447 259.3,594 5.2,447 5.2,153"
+           fill="#1b5e20" stroke="#ffd54f" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- A phylogeny (BEAST2) being installed -->
+  <path d="M 185.0 192.5 H 207.5 M 207.5 165.0 V 220.0 M 207.5 165.0 H 252.5 M 252.5 150.0 V 180.0 M 252.5 150.0 H 335.0 M 252.5 180.0 H 335.0 M 207.5 220.0 H 275.0 M 275.0 205.0 V 235.0 M 275.0 205.0 H 335.0 M 275.0 235.0 H 335.0" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="335.0" cy="150.0" r="9.9" fill="#ffffff"/><circle cx="335.0" cy="180.0" r="9.9" fill="#ffffff"/><circle cx="335.0" cy="205.0" r="9.9" fill="#ffffff"/><circle cx="335.0" cy="235.0" r="9.9" fill="#ffffff"/>
+  <path d="M 259 255 V 330" stroke="#ffd54f" stroke-width="22" stroke-linecap="round"/>
+  <polyline points="222,300 259,340 296,300" fill="none" stroke="#ffd54f"
+            stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 164 320 V 380 H 354 V 320" fill="none" stroke="#ffffff"
+        stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Name of the package -->
+  <text x="259.3" y="469" text-anchor="middle"
+        font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="bold"
+        font-size="40" fill="#ffffff">beastierinstall</text>
+</svg>
