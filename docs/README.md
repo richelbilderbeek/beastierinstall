@@ -24,6 +24,5 @@ uninstall_beast2()
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/beastierinstall)
 - [`beastier`](https://github.com/richelbilderbeek/beastier)
 - [BEAST2](https://www.beast2.org)
