@@ -59,18 +59,6 @@ references:
   version: '>= 2.5'
   year: '2025'
 - type: software
-  title: pryr
-  abstract: 'pryr: Tools for Computing on the Language'
-  notes: Imports
-  url: https://github.com/hadley/pryr
-  repository: https://CRAN.R-project.org/package=pryr
-  authors:
-  - family-names: Wickham
-    given-names: Hadley
-    email: hadley@rstudio.com
-  year: '2025'
-  doi: 10.32614/CRAN.package.pryr
-- type: software
   title: readr
   abstract: 'readr: Read Rectangular Text Data'
   notes: Imports

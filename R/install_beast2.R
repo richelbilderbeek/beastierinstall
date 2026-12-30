@@ -56,22 +56,15 @@ install_beast2 <- function(
   beautier::check_file_exists(local_path, "local_path")
 
   # Linux uses a tar file, Windows uses a zip file
-  extract_function_linux <- pryr::partial(
-    utils::untar,
-    tarfile = local_path,
-    exdir = path.expand(folder_name),
-    verbose = verbose
-  )
-  extract_function_win <- pryr::partial(
-    utils::unzip,
-    zipfile = local_path,
-    exdir = path.expand(folder_name)
-  )
-  extract_function <- extract_function_win
-  if (os != "win") {
-    extract_function <- extract_function_linux
+  if (os == "win") {
+    utils::unzip(zipfile = local_path, exdir = path.expand(folder_name))
+  } else {
+    utils::untar(
+      tarfile = local_path,
+      exdir = path.expand(folder_name),
+      verbose = verbose
+    )
   }
-  extract_function()
   beautier::check_file_exists(jar_file_path, "BEAST2 .jar path")
   if (verbose == TRUE) {
     message(paste("BEAST2 installed at", jar_file_path))
